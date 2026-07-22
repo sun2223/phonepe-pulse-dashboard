@@ -1,6 +1,6 @@
 # PhonePe Pulse Insights & Analytics Dashboard
+🚀 **Live Demo:** [Click Here to View the Interactive Dashboard](https://share.streamlit.io/-/auth/app?redirect_uri=https%3A%2F%2Fphonepe-pulse-dashboard-jorjjawqjitgn2bbcuqmfu.streamlit.app%2F)
 
-![Dashboard Preview](https://github.com/user-attachments/assets/dashboard-preview-placeholder)
 
 A comprehensive, end-to-end data engineering and analytics dashboard that visualizes India's digital payment landscape using data from the [PhonePe Pulse](https://github.com/PhonePe/pulse) repository.
 
